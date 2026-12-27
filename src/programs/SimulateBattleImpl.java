@@ -47,7 +47,7 @@ public class SimulateBattleImpl implements SimulateBattle {
                 }
 
                 Unit target = attacker.getProgram().attack();
-                if (target != null) {
+                if (target != null && target != attacker) {
                     anyActionInRound = true;
                     if (printBattleLog != null) {
                         printBattleLog.printBattleLog(attacker, target);

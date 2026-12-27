@@ -14,7 +14,7 @@ import java.util.Set;
 public class GeneratePresetImpl implements GeneratePreset {
     private static final int MAX_UNITS_PER_TYPE = 11;
     private static final int FIELD_HEIGHT = 21;
-    private static final int COMPUTER_START_X = 24;
+    private static final int COMPUTER_START_X = 0;
     private static final int COMPUTER_COLS = 3;
 
     @Override
